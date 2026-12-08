@@ -491,7 +491,7 @@ Additionally, we'll set up the Stable Diffusion WebUI application to easily load
 - [DALL·E-3](https://openai.com/index/dall-e-3/) integrated with [Designer](https://www.bing.com/images/create) (formerly Bing Image Creator)
 - [Midjourney](https://www.midjourney.com/showcase)
 - [DreamStudio](https://beta.dreamstudio.ai/generate)
-- [Stable Diffusion](https://stablediffusionweb.com/)
+- [Stable Diffusion](https://yeri.ai/)
 - [Canva Text to Image](https://www.canva.com/your-apps/text-to-image)
 - [Adobe Firefly](https://www.adobe.com/sensei/generative-ai/firefly.html)
 - [Imagen by Google](https://imagen.research.google/)
